@@ -1,4 +1,4 @@
-# ml_final_proj
+# DS 6021 Final Project
 
 Predicting US flight delays from 2024 BTS flight data. A flight counts as delayed when it arrived 15+ minutes late (any BTS delay cause recorded). Test the dashboard at this link https://ml-flight-dashboard.streamlit.app
 
