@@ -2,6 +2,8 @@
 
 Predicting US flight delays from 2024 BTS flight data. A flight counts as delayed when it arrived 15+ minutes late (any BTS delay cause recorded). Test the dashboard at this link https://ml-flight-dashboard.streamlit.app
 
+Our final presentation slides are in [Flight Delay Predictor.pdf](Flight%20Delay%20Predictor.pdf).
+
 ## Repo structure
 
 ```
@@ -15,6 +17,7 @@ ml_final_proj/
 │   ├── export_weather_artifacts.py   trains and writes the weather model from modeling_weather.ipynb
 │   └── artifacts/                    saved models and summary tables the app loads
 ├── data/                     downloaded parquet files (not in git, created by eda.ipynb)
+├── Flight Delay Predictor.pdf   final presentation slides
 └── ai_statement              how AI was used in this project
 ```
 
